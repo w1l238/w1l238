@@ -4,7 +4,7 @@
 **w1l238/w1l238** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-### Information Technology Graduate w/ CS Minor
+### Information Technology Graduate w/ Computer Science Minor in Software Development
 I’m a software developer with a background in IT systems and a strong foundation in Computer Science. I specialize in building applications and managing high-performance Linux environments.
 
 - **Currently Building:** A high-performance Financial Dashboard with real-time analytics.
